@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121214;
+    color: #ffffff;
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Шапка игрока */
+.hud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    background: #1e1e24;
+    padding: 15px 20px;
+    border-radius: 10px;
+    border-left: 4px solid #e63946;
+    margin-bottom: 20px;
+    justify-content: space-between;
+}
+
+.hud-item span {
+    font-weight: bold;
+    color: #4cc9f0;
+}
+
+/* Меню вкладок */
+.menu {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.menu button {
+    flex: 1;
+    padding: 12px;
+    background: #2b2d42;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.menu button:hover {
+    background: #e63946;
+}
+
+/* Чат / Уведомления */
+.log-box {
+    background: #0b0b0d;
+    border: 1px solid #333;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    color: #a8dadc;
+    font-family: monospace;
+}
+
+/* Вкладки */
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #f1faee;
+}
+
+/* Сетка карточек */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #1e1e24;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #2b2d42;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.card h3 {
+    color: #ffbe0b;
+}
+
+.card p {
+    font-size: 14px;
+    color: #adb5bd;
+}
+
+.btn-action {
+    padding: 10px;
+    background: #2a9d8f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-action:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+
+.btn-danger {
+    padding: 10px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background: #1e1e24;
+    color: white;
+    width: 300px;
+}
