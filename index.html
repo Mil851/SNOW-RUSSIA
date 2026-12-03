@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB RUSSIA RP — Браузерный РП проект</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Верхняя панель игрока (HUD) -->
+    <header class="hud">
+        <div class="hud-item">👤 Ник: <span id="player-name">Игрок_Новичок</span></div>
+        <div class="hud-item">⭐ Уровень: <span id="player-lvl">1</span> (<span id="player-exp">0</span>/100)</div>
+        <div class="hud-item">💵 Баланс: <span id="player-money">5000</span> ₽</div>
+        <div class="hud-item">🛡️ Фракция: <span id="player-faction">Безработный</span></div>
+    </header>
+
+    <!-- Навигация по меню -->
+    <nav class="menu">
+        <button onclick="openTab('jobs-tab')" class="active">💼 Работы (20)</button>
+        <button onclick="openTab('factions-tab')">🚓 Фракции (10)</button>
+        <button onclick="openTab('profile-tab')">⚙️ Профиль</button>
+    </nav>
+
+    <!-- Лог событий / РП чат -->
+    <div id="log-box" class="log-box">Добро пожаловать на сервер! Выберите работу, чтобы заработать первые деньги.</div>
+
+    <!-- Вкладка: РАБОТЫ -->
+    <main id="jobs-tab" class="tab-content active">
+        <h2>Биржа труда</h2>
+        <div id="jobs-list" class="grid-container"></div>
+    </main>
+
+    <!-- Вкладка: ФРАКЦИИ -->
+    <main id="factions-tab" class="tab-content">
+        <h2>Государственные и криминальные организации</h2>
+        <div id="factions-list" class="grid-container"></div>
+    </main>
+
+    <!-- Вкладка: ПРОФИЛЬ -->
+    <main id="profile-tab" class="tab-content">
+        <h2>Настройки персонажа</h2>
+        <input type="text" id="name-input" placeholder="Введите новый РП-ник (Имя_Фамилия)">
+        <button onclick="changeName()" class="btn-action">Сменить ник</button>
+        <button onclick="resetSave()" class="btn-danger">Сбросить прогресс</button>
+    </main>
+
+    <!-- Подключаем скрипты -->
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
